@@ -1,1 +1,37 @@
-Welcome to the osmapi-java wiki!
+# Java API
+Osmapi-java library provides a set of methods to query and modify OSM based information.
+
+There are four key API endpoints available:
+- ```SearchAPI``` provides methods for address searching
+- ```RoutingAPI``` provides methods for car route calculations
+- ```PlacesAPI``` provides methods for location queries (reverse geocoding)
+- ```OSMElementAPI``` provides methods for OSM source data manipulation (requires OSM account)
+
+## Endpoint: ```SearchAPI```
+```
+SearchAPIPlace[] findAddress(SearchAPIQuery query)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+query | address search query (full or prefix)
+
+### Returns
+Object | Description
+------------ | -------------
+SearchAPIPlace[] | array of matching addresses
+
+## Endpoint: ```RoutingAPI```
+```
+RoutingAPIPath findPath(RoutingAPIQuery query, Locale locale)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+query | query containing route calculation departure and arrival locations
+locale | locale for manouvers guidance (when requested)
+
+### Returns
+Object | Description
+------------ | -------------
+RoutingAPIPath | calculated route (optionally with manouvers/guidance)
