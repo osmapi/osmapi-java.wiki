@@ -91,3 +91,61 @@ osmCredentials | OSM account data
 Object | Description
 ------------ | -------------
 OSMNode | created node in OSM database
+
+```
+OSMNode updateNode(OSMNode node,String comment, OSMCredentials osmCredentials)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+node | node data to be modified (full update) in OSM database
+comment | change commit message
+osmCredentials | OSM account data
+
+### Returns
+Object | Description
+------------ | -------------
+OSMNode | updated node in OSM database
+
+```
+OSMWay getWay(long id)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+id | OSM id of the way to retrieve
+
+### Returns
+Object | Description
+------------ | -------------
+OSMWay | node data from OSM database
+
+```
+OSMWay createWay(OSMWay way,String comment, OSMCredentials osmCredentials)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+way | way data to be stored in OSM database
+comment | change commit message
+osmCredentials | OSM account data
+
+### Returns
+Object | Description
+------------ | -------------
+OSMWay | created way in OSM database
+
+```
+OSMWay updateWay(OSMWay way,String comment, OSMCredentials osmCredentials)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+way | way data to be modified (full update) in OSM database
+comment | change commit message
+osmCredentials | OSM account data
+
+### Returns
+Object | Description
+------------ | -------------
+OSMWay | updated way in OSM database
