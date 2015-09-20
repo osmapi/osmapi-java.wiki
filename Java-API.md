@@ -49,3 +49,16 @@ query | query containing position of interesting place (single position or bound
 Object | Description
 ------------ | -------------
 FeatureCollection | places matching given position, three types of match are supported: "exact" means this is the place for given location, "within" meaning that the result encompasses location and "near" meaning that the result is in the neighbourhood of the location
+
+```
+FeatureImage imageForFeature(Feature feature)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+feature | feture returned from queryPlace method
+
+### Returns
+Object | Description
+------------ | -------------
+FeatureImage | image representation of a given place (300x225px, png image)
