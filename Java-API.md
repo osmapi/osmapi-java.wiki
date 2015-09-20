@@ -35,3 +35,17 @@ locale | locale for manouvers guidance (when requested)
 Object | Description
 ------------ | -------------
 RoutingAPIPath | calculated route (optionally with manouvers/guidance)
+
+## Endpoint: ```PlacesAPI```
+```
+FeatureCollection queryPlace(PlacesAPIQuery query)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+query | query containing position of interesting place (single position or bounding box)
+
+### Returns
+Object | Description
+------------ | -------------
+FeatureCollection | places matching given position, three types of match are supported: "exact" means this is the place for given location, "within" meaning that the result encompasses location and "near" meaning that the result is in the neighbourhood of the location
