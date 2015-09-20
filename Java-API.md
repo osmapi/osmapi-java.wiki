@@ -149,3 +149,46 @@ osmCredentials | OSM account data
 Object | Description
 ------------ | -------------
 OSMWay | updated way in OSM database
+
+```
+OSMRelation getRelation(long id)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+id | OSM id of the relation to retrieve
+
+### Returns
+Object | Description
+------------ | -------------
+OSMRelation | relation data from OSM database
+
+```
+OSMRelation createRelation(OSMRelation relation,String comment, OSMCredentials osmCredentials)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+relation | relation data to be stored in OSM database
+comment | change commit message
+osmCredentials | OSM account data
+
+### Returns
+Object | Description
+------------ | -------------
+OSMRelation | created relation in OSM database
+
+```
+OSMRelation updateRelation(OSMRelation relation,String comment, OSMCredentials osmCredentials)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+relation | relation data to be modified (full update) in OSM database
+comment | change commit message
+osmCredentials | OSM account data
+
+### Returns
+Object | Description
+------------ | -------------
+OSMRelation | updated relation in OSM database
