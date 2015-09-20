@@ -62,3 +62,32 @@ feature | feture returned from queryPlace method
 Object | Description
 ------------ | -------------
 FeatureImage | image representation of a given place (300x225px, png image)
+
+## Endpoint: ```OsmElementAPI```
+```
+OSMNode getNode(long id)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+id | OSM id of the node to retrieve
+
+### Returns
+Object | Description
+------------ | -------------
+OSMNode | node data from OSM database
+
+```
+OSMNode createNode(OSMNode node,String comment, OSMCredentials osmCredentials)
+```
+### Arguments
+Argument | Description
+------------ | -------------
+node | node data to be stored in OSM database
+comment | change commit message
+osmCredentials | OSM account data
+
+### Returns
+Object | Description
+------------ | -------------
+OSMNode | created node in OSM database
